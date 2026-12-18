@@ -1,0 +1,19 @@
+{
+  "name": "Лазерный путь — космическая головоломка",
+  "short_name": "Лазерный путь",
+  "description": "Расставляй зеркала пальцем, чтобы луч из маяка зажёг все кристаллы. 100 уровней, 10 секторов, космос. Работает офлайн.",
+  "lang": "ru",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#07051a",
+  "theme_color": "#07051a",
+  "categories": ["games", "puzzle"],
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
